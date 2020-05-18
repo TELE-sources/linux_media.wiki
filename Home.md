@@ -1,9 +1,3 @@
-Home
-Gary Hunt edited this page on 14 Mar · 143 revisions
-Support
-If you have any any questions, please send an email to support@tbsdtv.com. Your comments and advice will be highly appreciated.
-
-Downloading and building
 git clone https://github.com/tbsdtv/media_build.git
 git clone --depth=1 https://github.com/tbsdtv/linux_media.git -b latest ./media
 cd media_build
